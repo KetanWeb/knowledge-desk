@@ -1,5 +1,7 @@
 # Knowledge Desk
 
+![Knowledge Desk search workspace](knowledge-desk.jpg)
+
 A responsive, standalone information-retrieval workspace for business knowledge bases. Designed as a portfolio implementation, created with AI assistance.
 
 ## Run
